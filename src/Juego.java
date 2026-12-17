@@ -11,28 +11,28 @@ public class Juego {
         "Greninja", "Arcanine", "Chikorita", "Ho-Oh",
         "Gyarados", "Sceptile"
     };
-
+    // Tipos de cada pokemon
     private static final String[] tipos = {
         "Fuego", "Planta", "Agua", "Fuego",
         "Planta", "Agua", "Fuego", "Planta", "Agua",
         "Agua", "Fuego", "Planta", "Fuego",
         "Agua", "Planta"
     };
-
+    // Nombres de ataques
     private static final String[] nombresAtaques = {
         "Ascuas", "Rueda Fuego", "Lanzallamas",
         "Pistola Agua", "Burbuja", "Hidrobomba",
         "Latigo Cepa", "Hoja Afilada", "Energibola",
         "Placaje", "Ataque Rapido", "Golpe Cuerpo"
     };
-
+    // La potencia de cada ataque
     private static final int[] potenciaAtaques = {
         20, 35, 50,
         20, 35, 50,
         20, 35, 50,
         15, 25, 40
     };
-
+    // Id de los ataques
     private static final int[][] ataquesPokemon = {
         {0, 1, 9},
         {6, 7, 9},
