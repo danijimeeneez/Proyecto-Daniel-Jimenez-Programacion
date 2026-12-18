@@ -937,7 +937,7 @@ public class Juego {
                 System.out.println(ColoresANSI.ROJO + "Un ladron aparece y te exige 50 monedas." + ColoresANSI.RESET);
 
                 if (monedas[0] >= 50) {
-                    monedas[0] = monedas[0] + 50;
+                    monedas[0] = monedas[0] - 50;
                     System.out.println(ColoresANSI.ROJO + "El ladron huye con tus 50 monedas." + ColoresANSI.RESET);
                 } else {
                     System.out.println(ColoresANSI.ROJO + "No tienes 50 monedas. El ladron se marcha." + ColoresANSI.RESET);
@@ -1631,7 +1631,9 @@ public class Juego {
                 elegido = LectorConsola.leerEntero(teclado, "");
             }
 
-            if (elegido > 0 && nivel[elegido - 1] < 100) {
+            if (elegido == 0) {
+                System.out.println(ColoresANSI.GRIS + "Has cancelado el uso del caramelo." + ColoresANSI.RESET);
+            } else if (nivel[elegido - 1] < 100) {
                 int p = elegido - 1;
 
                 nivel[p]++;
@@ -1643,8 +1645,8 @@ public class Juego {
                 bonusDefensa[p] += 3;
 
                 System.out.println(ColoresANSI.VERDE + nombres[equipo[p]] + " sube al nivel " + nivel[p] + ": Vida, Ataque y Defensa +3" + ColoresANSI.RESET);
-            }else{
-                System.out.println(ColoresANSI.ROJO + "El Pokemon elegido ya está a nivel máximo" + ColoresANSI.RESET);
+            } else {
+                System.out.println(ColoresANSI.ROJO + "El Pokemon elegido ya esta a nivel maximo." + ColoresANSI.RESET);
             }
 
         }
